@@ -8,11 +8,25 @@ pause
 ### bugs
 ```
 >>> class A(QObject): pass
-... 
 >>> A.a = 1
 >>> A.a
 1
 >>> A.a = 2
 >>> A.a
 1
+
+```
+
+### examples
+```
+broken:
+examples\tools\qtdemo\
+examples\hyperui\hyperuilib
+svg icons
+QAbstractItemView.viewOptions().font
+self.view.selectionModel().selectionChanged.connect(self.updateActions)
+
+intresting:
+mandelbrot
+pixelator
 ```
