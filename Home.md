@@ -1,8 +1,8 @@
 ###links
-https://bugreports.qt.io/browse/PYSIDE
-https://code.qt.io/cgit/pyside/pyside.git/log/
-https://code.qt.io/cgit/pyside/pyside-setup.git/log/
-https://www.archlinux.org/packages/community-testing/i686/python2-pyside/
+* https://bugreports.qt.io/browse/PYSIDE
+* https://code.qt.io/cgit/pyside/pyside.git/log/
+* https://code.qt.io/cgit/pyside/pyside-setup.git/log/
+
 
 ```cmd
 set PATH=F:\apps\qt\4.8\lib;%PATH%
