@@ -1,3 +1,9 @@
+###links
+https://bugreports.qt.io/browse/PYSIDE
+https://code.qt.io/cgit/pyside/pyside.git/log/
+https://code.qt.io/cgit/pyside/pyside-setup.git/log/
+https://www.archlinux.org/packages/community-testing/i686/python2-pyside/
+
 ```cmd
 set PATH=F:\apps\qt\4.8\lib;%PATH%
 call "C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\vcvarsall.bat" x86
