@@ -12,20 +12,7 @@ pause
 ```
 
 ### bugs
-```python
->>> class A(QObject): pass
->>> A.a = 1
->>> A.a
-1
->>> A.a = 2
->>> A.a
-1
-
->>> MSG.__getattribute__ == QObject.__getattribute__
-False
->>> MSG.__getattribute__ == object.__getattribute__
-True
-```
+...
 
 ### examples
 ```
