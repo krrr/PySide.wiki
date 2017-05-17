@@ -1,4 +1,4 @@
-###links
+### links
 * https://bugreports.qt.io/browse/PYSIDE
 * https://code.qt.io/cgit/pyside/pyside.git/log/
 * https://code.qt.io/cgit/pyside/pyside-setup.git/log/
@@ -17,13 +17,12 @@ pause
 ### examples
 ```
 broken:
-examples\tools\qtdemo\
-examples\hyperui\hyperuilib
-svg icons
-QAbstractItemView.viewOptions().font
-self.view.selectionModel().selectionChanged.connect(self.updateActions)
+svg icons: tray richtext/textobject
+itemviews/chart: QAbstractItemView.viewOptions().font
+editabletreemodel: self.view.selectionModel().selectionChanged.connect(self.updateActions)
 
 intresting:
+hyperui
 mandelbrot
 pixelator
 ```
