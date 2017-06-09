@@ -17,9 +17,9 @@ pause
 ### examples
 ```
 broken:
-svg icons: tray richtext/textobject
-itemviews/chart: QAbstractItemView.viewOptions().font
-editabletreemodel: self.view.selectionModel().selectionChanged.connect(self.updateActions)
+richtext/textobject: multi inherit, interface
+itemviews/chart: `QAbstractItemView.viewOptions().font`
+editabletreemodel: `self.view.selectionModel().selectionChanged.connect(self.updateActions)`
 
 intresting:
 hyperui
